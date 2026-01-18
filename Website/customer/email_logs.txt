@@ -1,0 +1,42 @@
+To: admin@website.com
+Subject: طلب جديد - abdooo - شمير سوفت
+Message: 
+            <div style='font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto;'>
+                <h2 style='color: #333;'>طلب جديد من شمير سوفت</h2>
+                <div style='background: #f8f9fa; padding: 20px; border-radius: 8px; margin: 20px 0;'>
+                    <h3 style='color: #007bff;'>تفاصيل الطلب</h3>
+                    <p><strong>رقم الطلب:</strong> #6</p>
+                    <p><strong>المنتج:</strong> abdooo</p>
+                    <p><strong>السعر:</strong> 5000.00 ريال</p>
+                    <p><strong>العميل:</strong> زائر</p>
+                    <p><strong>البريد الإلكتروني:</strong> alshmereabdlrhman@gmail.com</p>
+                    <p><strong>الرسالة:</strong> لا توجد رسالة</p>
+                    <p><strong>الوقت:</strong> 2026-01-16 18:00:55</p>
+                </div>
+                <p>يمكنك إدارة الطلب من خلال لوحة التحكم.</p>
+                <hr style='border: none; border-top: 1px solid #eee; margin: 20px 0;'>
+                <p style='color: #666; font-size: 12px;'>هذه الرسالة أرسلت تلقائياً من شمير سوفت</p>
+            </div>
+        
+
+To: admin@website.com
+Subject: طلب جديد - abdooo - شمير سوفت
+Message: 
+            <div style='font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto;'>
+                <h2 style='color: #333;'>طلب جديد من شمير سوفت</h2>
+                <div style='background: #f8f9fa; padding: 20px; border-radius: 8px; margin: 20px 0;'>
+                    <h3 style='color: #007bff;'>تفاصيل الطلب</h3>
+                    <p><strong>رقم الطلب:</strong> #7</p>
+                    <p><strong>المنتج:</strong> abdooo</p>
+                    <p><strong>السعر:</strong> 5000.00 ريال</p>
+                    <p><strong>العميل:</strong> زائر</p>
+                    <p><strong>البريد الإلكتروني:</strong> alshmereabdlrhman@gmail.com</p>
+                    <p><strong>الرسالة:</strong> لا توجد رسالة</p>
+                    <p><strong>الوقت:</strong> 2026-01-16 18:03:17</p>
+                </div>
+                <p>يمكنك إدارة الطلب من خلال لوحة التحكم.</p>
+                <hr style='border: none; border-top: 1px solid #eee; margin: 20px 0;'>
+                <p style='color: #666; font-size: 12px;'>هذه الرسالة أرسلت تلقائياً من شمير سوفت</p>
+            </div>
+        
+
